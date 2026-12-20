@@ -38,6 +38,9 @@ Currently working on security tools, network utilities, labs, and infrastructure
 
 ## 🧪 Selected work
 
+### [Q-Clean](https://github.com/TW4RDYDEV/Q-Clean)
+Privacy-first Windows cleanup utility with selective scanning, file-level review, controlled deletion, and detailed cleanup reports in a modern desktop interface.
+
 ### [NEXUS](https://github.com/TW4RDYDEV/NEXUS)
 Local-first offensive security engagement platform for mapping assets, credentials, sessions, pivots, findings, evidence, and attack paths.
 
