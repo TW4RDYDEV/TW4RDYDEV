@@ -220,7 +220,7 @@ Progress to level 63
 <rect
     x="36"
     y="229"
-    width="446.9"
+    width="450.7"
     height="10"
     rx="5"
     fill="url(#rankBar)"
@@ -232,7 +232,7 @@ Progress to level 63
     font-size="11"
     fill="#c9d1d9"
 >
-1,742 / 1,910 XP
+1,757 / 1,910 XP
 </text>
 
 <text
@@ -243,7 +243,7 @@ Progress to level 63
     font-weight="700"
     fill="#8b949e"
 >
-91.2%
+92.0%
 </text>
 
 
@@ -312,7 +312,7 @@ TOTAL XP
     font-weight="800"
     fill="#f0f6fc"
 >
-51,820
+51,835
 </text>
 
 
@@ -434,7 +434,7 @@ GLOBAL
     font-weight="800"
     fill="#f0f6fc"
 >
-#880
+#887
 </text>
 
 
